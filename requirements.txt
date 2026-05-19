@@ -1,0 +1,22 @@
+# Core pipeline and dashboard dependencies
+pypdf
+spacy
+spacy-layout
+torch
+sentence-transformers
+numpy
+scikit-learn
+streamlit
+tqdm
+rich
+langdetect
+
+# Dashboard and analysis script dependencies
+pandas
+altair
+plotly
+matplotlib
+seaborn
+
+# spaCy models (installed separately, not via pip):
+# python -m spacy download en_core_web_sm

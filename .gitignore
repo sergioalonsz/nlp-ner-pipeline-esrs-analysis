@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# System files
+**/.DS_Store
+
+# Intermediate pipeline outputs (regenerable)
+resultados_finales.jsonl
+temp_visualizacion.html
+
+# Optional local graphic outputs
+*.png
+!default/data/figures/**/*.png
+
+# IDE / editor settings (contain machine-specific absolute paths)
+.vscode/
